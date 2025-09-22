@@ -1,0 +1,40 @@
+# FastAPI and web framework dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic[email]==2.4.2  # Using v2 for better performance
+pydantic-settings==2.0.3  # Settings management
+email-validator==2.0.0  # Required for pydantic email validation
+
+# Authentication and security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# Vector store and embeddings
+supabase-py==2.0.0  # Official Supabase Python client
+pgvector==0.2.3  # PostgreSQL vector extension support
+sentence-transformers==2.2.2  # For efficient local embeddings
+
+# LangChain framework
+langchain==0.0.325
+langchain-community==0.0.10
+langchain-core==0.1.0
+
+# AI/ML dependencies
+google-generativeai==0.3.2  # Gemini API
+numpy==1.24.3
+
+# Code processing
+GitPython==3.1.40  # Git repository handling
+python-magic==0.4.27  # File type detection
+python-magic-bin==0.4.14; platform_system == "Windows"  # Required for Windows
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2  # For async HTTP requests
+
+# Utilities
+requests==2.31.0
+aiofiles==23.2.1  # Async file operations
